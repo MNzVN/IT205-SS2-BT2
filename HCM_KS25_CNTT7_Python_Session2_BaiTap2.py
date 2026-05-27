@@ -1,9 +1,13 @@
-print("BLOOD DONOR SCREENING SYSTEM")
-donor_age = int(input("Enter donor's age: "))
-donor_weight = float(input("Enter donor's weight (kg): "))
-
+donor_age = int(input("Nhập tuổi: "))
+donor_weight = float(input("Nhập cân nặng: "))
 
 if donor_age >= 18 and donor_weight >= 50:
-    print("Result: ELIGIBLE. Please proceed to the blood donation room.")
+    print("ĐỦ ĐIỀU KIỆN")
 else:
-    print("Result: NOT ELIGIBLE. Thank you for your interest.")
+    print("KHÔNG ĐỦ ĐIỀU KIỆN")
+
+    if donor_age < 18:
+        print("- Chưa đủ 18 tuổi")
+
+    if donor_weight < 50:
+        print("- Cân nặng dưới 50kg")
